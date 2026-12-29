@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Echoes of the End - Resources",
+    "description": "Textures and visuals for Echoes of the End",
+    "uuid": "a1b7e9f4-2c6d-4f0a-8d5b-6e9f1a2c3d44",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "b2c8f0a5-3d7e-4a1b-9e6c-7f0a2b3c4d55",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    }
+  ]
+}
