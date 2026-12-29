@@ -76,7 +76,7 @@ public final class ModContent {
     public static final java.util.function.Supplier<CreativeModeTab> ECHOES_TAB = CREATIVE_TABS.register("echoes_tab", () ->
         CreativeModeTab.builder().title(Component.translatable("itemGroup.endechoes.echoes_tab"))
             .icon(() -> new ItemStack(VOID_CRYSTAL.get()))
-            .displayItems((parameters, output) -> ITEMS.getEntries().forEach(output::accept)).build());
+            .displayItems((parameters, output) -> ITEMS.getEntries().forEach(holder -> output.accept(holder.get()))).build());
 
     public static void register(net.neoforged.bus.api.IEventBus bus) {
         BLOCKS.register(bus); ITEMS.register(bus); CREATIVE_TABS.register(bus);
