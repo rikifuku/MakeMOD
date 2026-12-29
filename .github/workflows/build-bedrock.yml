@@ -1,0 +1,43 @@
+name: Build Echoes of the End Bedrock Add-on
+on:
+  push:
+    paths:
+      - 'bedrock/**'
+      - '.github/workflows/build-bedrock.yml'
+    branches: [ main ]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate JSON files
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for p in pathlib.Path("bedrock").rglob("*.json"):
+              json.loads(p.read_text(encoding="utf-8"))
+              print("OK", p)
+          PY
+      - name: Package mcaddon
+        run: |
+          python - <<'PY'
+          import zipfile
+          from pathlib import Path
+          root=Path("bedrock")
+          out=Path("Echoes-of-the-End-Bedrock.mcaddon")
+          with zipfile.ZipFile(out,"w",zipfile.ZIP_DEFLATED) as z:
+              for pack in ("behavior_pack","resource_pack"):
+                  for p in (root/pack).rglob("*"):
+                      if p.is_file():
+                          z.write(p, p.relative_to(root).as_posix())
+          print(out, out.stat().st_size)
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Echoes-of-the-End-Bedrock-mcaddon
+          path: Echoes-of-the-End-Bedrock.mcaddon
+          if-no-files-found: error
+          retention-days: 14
