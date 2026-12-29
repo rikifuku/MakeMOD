@@ -3,7 +3,10 @@
   "temperature": 0.7,
   "downfall": 0.1,
   "effects": {
-    "water_color": "#62503d"
+    "fog_color": 7364697,
+    "sky_color": 7500402,
+    "water_color": 6443069,
+    "water_fog_color": 4343613
   },
   "carvers": [],
   "features": [
