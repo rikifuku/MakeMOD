@@ -34,5 +34,6 @@
   "item.endechoes.glacial_membrane": "氷河の膜",
   "item.endechoes.hunter_fang": "ハンターの牙",
   "itemGroup.endechoes.echoes_tab": "終界の残響",
-  "entity.endechoes.aster_knight": "アステルの騎士"
+  "entity.endechoes.aster_knight": "アステルの騎士",
+  "item.endechoes.aster_record": "アステルの記録片"
 }

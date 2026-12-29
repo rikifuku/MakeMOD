@@ -72,6 +72,7 @@ public final class ModContent {
     public static final DeferredItem<Item> VOID_ESSENCE = ITEMS.registerSimpleItem("void_essence");
     public static final DeferredItem<Item> GLACIAL_MEMBRANE = ITEMS.registerSimpleItem("glacial_membrane");
     public static final DeferredItem<Item> HUNTER_FANG = ITEMS.registerSimpleItem("hunter_fang");
+    public static final DeferredItem<Item> ASTER_RECORD = ITEMS.registerSimpleItem("aster_record");
 
     public static final java.util.function.Supplier<CreativeModeTab> ECHOES_TAB = CREATIVE_TABS.register("echoes_tab", () ->
         CreativeModeTab.builder().title(Component.translatable("itemGroup.endechoes.echoes_tab"))
