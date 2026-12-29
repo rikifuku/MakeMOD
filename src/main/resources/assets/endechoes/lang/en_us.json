@@ -3,5 +3,6 @@
   "biome.endechoes.abyssal_end": "Abyssal End",
   "biome.endechoes.floating_ruins": "Floating Ruins",
   "biome.endechoes.corrupted_end": "Corrupted End",
-  "biome.endechoes.frozen_end": "Frozen End"
+  "biome.endechoes.frozen_end": "Frozen End",
+  "itemGroup.endechoes.echoes_tab": "Echoes of the End"
 }
