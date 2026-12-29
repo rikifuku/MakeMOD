@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:nether_star"
+    },
+    {
+      "item": "endechoes:ancient_alloy"
+    }
+  ],
+  "result": {
+    "id": "endechoes:aster_sigil",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "minecraft:amethyst_cluster"
+    },
+    {
+      "item": "endechoes:void_crystal"
+    }
+  ],
+  "result": {
+    "id": "endechoes:prisma_shard",
+    "count": 1
+  }
+}
