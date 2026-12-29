@@ -46,6 +46,9 @@ def generateModMetadata = tasks.register("generateModMetadata", ProcessResources
     ]
     inputs.properties replaceProperties
     from "src/main/templates"
+    filesMatching("META-INF/neoforge.mods.toml") {
+        expand replaceProperties
+    }
     into "build/generated/sources/modMetadata"
 }
 sourceSets.main.resources.srcDir generateModMetadata
