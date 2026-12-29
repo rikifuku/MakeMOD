@@ -14,6 +14,7 @@ public final class EndEchoes {
     public EndEchoes(IEventBus modEventBus) {
         ModContent.register(modEventBus);
         com.echoesoftheend.registry.ModEntities.register(modEventBus);
+        com.echoesoftheend.registry.ModBiomeSources.register(modEventBus);
         LOGGER.info("Echoes of the End: content registered.");
     }
 }

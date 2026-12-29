@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:the_end",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "minecraft:end",
+    "biome_source": {
+      "type": "endechoes:aster_end",
+      "end": "minecraft:the_end",
+      "crystal_forest": "endechoes:crystal_forest",
+      "abyssal_end": "endechoes:abyssal_end",
+      "floating_ruins": "endechoes:floating_ruins",
+      "corrupted_end": "endechoes:corrupted_end",
+      "frozen_end": "endechoes:frozen_end"
+    }
+  }
+}
