@@ -76,20 +76,7 @@ public final class ModContent {
     public static final java.util.function.Supplier<CreativeModeTab> ECHOES_TAB = CREATIVE_TABS.register("echoes_tab", () ->
         CreativeModeTab.builder().title(Component.translatable("itemGroup.endechoes.echoes_tab"))
             .icon(() -> new ItemStack(VOID_CRYSTAL.get()))
-            .displayItems((parameters, output) -> {
-                output.accept(VOID_CRYSTAL_BLOCK); output.accept(CRYSTALLIZED_END_STONE);
-                output.accept(LUMINOUS_CRYSTAL_MOSS); output.accept(ABYSSAL_STONE);
-                output.accept(PULSING_OBSIDIAN); output.accept(ASTER_BRICKS);
-                output.accept(FLOATING_STONE); output.accept(CORRUPTED_SOIL);
-                output.accept(FROST_END_STONE); output.accept(CRYSTAL_TREE_LOG);
-                output.accept(CRYSTAL_TREE_PLANKS); output.accept(VOID_LANTERN);
-                output.accept(SPORE_POD); output.accept(FROST_CRYSTAL);
-                output.accept(VOID_CRYSTAL); output.accept(CRYSTAL_DUST); output.accept(CRYSTAL_CORE);
-                output.accept(ABYSSAL_INGOT); output.accept(ANCIENT_ALLOY); output.accept(FROST_SILVER);
-                output.accept(CORRUPT_CORE); output.accept(LIVING_FIBER); output.accept(CRYSTAL_HEART);
-                output.accept(ECHO_DUST); output.accept(ASTER_SIGIL); output.accept(PRISMA_SHARD);
-                output.accept(VOID_ESSENCE); output.accept(GLACIAL_MEMBRANE); output.accept(HUNTER_FANG);
-            }).build());
+            .displayItems((parameters, output) -> ITEMS.getEntries().forEach(output::accept)).build());
 
     public static void register(net.neoforged.bus.api.IEventBus bus) {
         BLOCKS.register(bus); ITEMS.register(bus); CREATIVE_TABS.register(bus);
