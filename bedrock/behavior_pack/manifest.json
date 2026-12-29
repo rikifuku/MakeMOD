@@ -1,0 +1,46 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Echoes of the End - Behavior",
+    "description": "End expansion gameplay pack",
+    "uuid": "d7e4b6c1-6f3a-4c8d-9a2e-1b5c7d8e9f10",
+    "version": [
+      0,
+      1,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "e8f5c7d2-7a4b-4d9e-8b3f-2c6d8e9f0a11",
+      "version": [
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "f9a6d8e3-8b5c-4e0f-9c4a-3d7e9f0b1c22",
+      "version": [
+        0,
+        1,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ]
+}
