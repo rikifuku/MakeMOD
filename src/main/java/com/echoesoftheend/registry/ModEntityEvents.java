@@ -2,6 +2,7 @@ package com.echoesoftheend.registry;
 
 import com.echoesoftheend.EndEchoes;
 import com.echoesoftheend.entity.AsterKnight;
+import com.echoesoftheend.entity.PrismaMatriarch;
 import net.minecraft.world.entity.SpawnPlacementTypes;
 import net.minecraft.world.entity.monster.Monster;
 import net.minecraft.world.level.levelgen.Heightmap;
@@ -17,6 +18,7 @@ public final class ModEntityEvents {
     @SubscribeEvent
     public static void registerAttributes(EntityAttributeCreationEvent event) {
         event.put(ModEntities.ASTER_KNIGHT.get(), AsterKnight.createAttributes().build());
+        event.put(ModEntities.PRISMA_MATRIARCH.get(), PrismaMatriarch.createAttributes().build());
     }
 
     @SubscribeEvent

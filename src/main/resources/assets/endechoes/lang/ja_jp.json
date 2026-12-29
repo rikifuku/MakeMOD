@@ -35,5 +35,6 @@
   "item.endechoes.hunter_fang": "ハンターの牙",
   "itemGroup.endechoes.echoes_tab": "終界の残響",
   "entity.endechoes.aster_knight": "アステルの騎士",
-  "item.endechoes.aster_record": "アステルの記録片"
+  "item.endechoes.aster_record": "アステルの記録片",
+  "entity.endechoes.prisma_matriarch": "水晶母体プリズマ"
 }

@@ -35,5 +35,6 @@
   "item.endechoes.glacial_membrane": "Glacial Membrane",
   "item.endechoes.hunter_fang": "Hunter Fang",
   "entity.endechoes.aster_knight": "Aster Knight",
-  "item.endechoes.aster_record": "Aster Record Fragment"
+  "item.endechoes.aster_record": "Aster Record Fragment",
+  "entity.endechoes.prisma_matriarch": "Prisma Matriarch"
 }
