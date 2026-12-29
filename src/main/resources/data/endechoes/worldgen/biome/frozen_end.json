@@ -1,0 +1,22 @@
+{
+  "has_precipitation": false,
+  "temperature": -0.5,
+  "downfall": 0.3,
+  "effects": {
+    "water_color": "#a9e8f2"
+  },
+  "carvers": [],
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+  ]
+}
