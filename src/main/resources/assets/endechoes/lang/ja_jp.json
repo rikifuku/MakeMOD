@@ -28,5 +28,6 @@
   "item.endechoes.void_essence": "虚無のエッセンス",
   "item.endechoes.glacial_membrane": "氷河の膜",
   "item.endechoes.hunter_fang": "ハンターの牙",
-  "itemGroup.endechoes.echoes_tab": "終界の残響"
+  "itemGroup.endechoes.echoes_tab": "終界の残響",
+  "entity.endechoes.aster_knight": "アステルの騎士"
 }
