@@ -13,6 +13,7 @@ public final class EndEchoes {
 
     public EndEchoes(IEventBus modEventBus) {
         ModContent.register(modEventBus);
-        LOGGER.info("Echoes of the End: materials registered.");
+        com.echoesoftheend.registry.ModEntities.register(modEventBus);
+        LOGGER.info("Echoes of the End: content registered.");
     }
 }
